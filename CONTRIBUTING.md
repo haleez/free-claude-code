@@ -1,3 +1,4 @@
+termux non root
 # Contributing
 
 Thanks for helping improve Free Claude Code. Keep changes focused, test the behavior you change, and preserve the public Claude Code and Codex workflows.
